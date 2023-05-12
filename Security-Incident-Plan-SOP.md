@@ -1,20 +1,20 @@
-# Security Incident Plan SOP for 5 Star Solutions
+# Security Incident Plan SOP for Five Star Solutions
 
 ### Purpose:
-The purpose of this Security Incident Plan Standard Operating Procedure (SOP) is to provide guidelines to 5 Star Solutions employees to manage security incidents effectively and efficiently.
+The purpose of this Security Incident Plan Standard Operating Procedure (SOP) is to provide guidelines to Five Star Solutions employees to manage security incidents effectively and efficiently.
 
 ### Scope:
-This SOP is applicable to all 5 Star Solutions employees who handle company information, including contractors, vendors, and any other individuals who may come into contact with the company’s information assets.
+This SOP is applicable to all Five Star Solutions employees who handle company information, including contractors, vendors, and any other individuals who may come into contact with the company’s information assets.
 
 ### Definitions:
-Security Incident: An event that violates the confidentiality, integrity, or availability of 5 Star Solutions’ information assets or systems.
+Security Incident: An event that violates the confidentiality, integrity, or availability of Five Star Solutions’ information assets or systems.
 
 Incident Response Team: A designated group of employees responsible for managing and coordinating the response to a security incident.
 
 SOP: Standard Operating Procedure
 
 ### Preparation:
-1.1. 5 Star Solutions will establish an Incident Response Team (IRT) comprising key personnel responsible for managing and coordinating the response to security incidents.
+1.1. Five Star Solutions will establish an Incident Response Team (IRT) comprising key personnel responsible for managing and coordinating the response to security incidents.
 1.2. The IRT will maintain a current list of emergency contact numbers and ensure that it is readily available to all employees.
 1.3. The IRT will conduct regular security training sessions for all employees to create awareness about security incidents and how to respond to them.
 1.4. The IRT will review and update this SOP at least once a year.
@@ -46,7 +46,7 @@ SOP: Standard Operating Procedure
 7.2. The IRT will maintain open and transparent communication channels with stakeholders to ensure that they are kept informed of the security incident and its impact.
 
 ### Conclusion:
-5 Star Solutions is committed to ensuring the security of its information assets and systems. This SOP provides a framework to enable effective and efficient management of security incidents. All employees are expected to comply with this SOP and report any security incidents immediately.
+Five Star Solutions is committed to ensuring the security of its information assets and systems. This SOP provides a framework to enable effective and efficient management of security incidents. All employees are expected to comply with this SOP and report any security incidents immediately.
 
 Revisions:
 5/12/2023-Jeremy Patton-initial commit.
