@@ -78,8 +78,6 @@
 
 ## **Communication Plan**
 
-    + Before beginning to tackle the project, determine how your group will communicate with each other. This is not an individual effort. Make sure everyone feels comfortable with the identified methods of speaking up.
-
 + **What hours will you be available to communicate?**
 
     + 9am-6pm PST
