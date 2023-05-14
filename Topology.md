@@ -1,0 +1,1 @@
+![](https://github.com/Five-Star-Solutions/Supporting-Documentation/blob/main/cloudArchitecture.jpg "Slidedeck")
