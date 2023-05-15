@@ -25,19 +25,19 @@
   * Linux server instance containing PII and PCI data
   * Data needs to be encrypted at rest and in transit
 
-** SIEM / Log aggregation system **
+**SIEM / Log aggregation system**
 * Splunk, CloudWatch, Elastic Stack
 * Configured to ingest event logs in real-time from key assets including EC2 instances
 * Show an attack TTP, the attack must incorporate a Python script using a new library you have yet to work with.
 * The attack should trigger an event that gets ingested by the SIEM solution
 
-** Cloud Monitoring **
+**Cloud Monitoring**
 * Capture traffic for the client to demonstrate how the attack TTPs would be detected in the AWS Cloud using VPC Flow Logs and any additional automation necessary
 * An AWS Lambda function triggering a relevant response to a detected threat (this fulfills the requirement for a shell script)
 * Monitor for threat activity in your AWS environment
 * Monitor Security Logs for failed SSH attempts on your instances
 
-** Novelty **
+**Novelty**
 * Challenge yourselves to implement a novel tool, system, or technique not demonstrated or performed during lab time in term 1 of your Ops 401 class.
 
-** Stretch Goals **
+**Stretch Goals**
