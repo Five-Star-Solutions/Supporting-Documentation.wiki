@@ -2,11 +2,11 @@
 
 Our cloud architecture is designed as a multi-layered structure that enables organizations to build scalable and secure applications on AWS. 
 
-* Layer 1: AWS Identity and Access Management (IAM)
+## Layer 1: AWS Identity and Access Management (IAM)
 
-  -When users sign into the service, they encounter the first layer of the architecture, which is AWS IAM. IAM grants them access to the stack of AWS services based on their permissions.
+  - When users sign into the service, they encounter the first layer of the architecture, which is AWS IAM. IAM grants them access to the stack of AWS services based on their permissions.
 
-* Layer 2: *AWS Guard Duty*
+### Layer 2: **AWS Guard Duty
 
   - The second layer of security is provided by AWS Guard Duty, which monitors services such as EC2, S3 Bucket, and VPC. If any security protocol is violated, it reports to AWS Cloudwatch.
 
