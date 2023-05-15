@@ -1,16 +1,16 @@
 # Project Scope
 
-### Problem Domain
+### <u> Problem Domain </u>
 
 * Your team has been contracted to improve the cybersecurity processes and systems for a client company, focusing on logging, monitoring, and detecting of malicious activity on cloud infrastructure.
 
-### Scope
+<u> ### Scope </u>
 
 * Five Star Solutions has reviewed the client’s needs and is ready to deploy a secure cloud architecture to meet them. The team's focus is to create a secure environment for the employees and safe transactions for the company’s customers. The team will accomplish this by implementing proper permissions for the employees, and setup servers that are up to standard with industry security policies and procedures, as well as shielding PII and PCI behind layers of secure networks. 
 
   Five Star Solution will make sure all cloud traffic is being monitored for usage, security compliance, error handling, threat protection, and runaway services by setting up boundaries and automating alerts, triggers, and remedial actions. Furthermore, cloud activity will be logged and stored for security analysis, incident response, and auditing.
 
-### MVP’s
+<u>### MVP’s</u>
 
 **IAM**
 * Proper IAM best practices must be implemented for the root account
