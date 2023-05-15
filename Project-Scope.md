@@ -12,12 +12,12 @@
 
 ### MVP’s
 
-** IAM **
+**IAM**
 * Proper IAM best practices must be implemented for the root account
 * Proper IAM for all team members must be implemented using AWS best practices
 
 
-** Server Hardening and Data Protection **
+**Server Hardening and Data Protection**
 * CIS-compliant Windows Server DC hosted on a private subnet of a VPC and accessible only via VPN tunneling
   * Data needs to be encrypted at rest and encrypted in transit
   * Deploy Sysmon to generate security-relevant system logs
